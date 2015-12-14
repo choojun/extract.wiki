@@ -16,3 +16,6 @@ Proper data pre-processing, network structure selection, and network training al
 ### .com perspective 
 * As a common platform for integrating third party or proprietary solutions.
 * As a development platform for software houses to extend their product designs and solutions. 
+
+
+
