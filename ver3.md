@@ -35,13 +35,13 @@ db_schema=
 log4j_lcf=/home/choojun/workspace_wou/extract2/src/log4j.xml
 
 ##################################
-#Parameters in USM Extract
+#Parameters in Extract
 ##################################
-# learning parameter for FAM & PFAM: 
+# learning parameter for FAM: 
 # 0 < arta_beta <= 1 where value arta_beta -> 0, network is more resistance to noisy data;  
 # value arta_beta -> 1, network is less resistance to noisy data. default = 1.0
 arta_beta=1.0
-# vigilance parameter for FAM & PFAM: 
+# vigilance parameter for FAM: 
 # 0 <= arta_rho/TestARTa_rho <= 1 to test the similarity of the given test samples with the prototype coded by network. 
 # arta_rho/TestARTa_rho -> 0, system will pass the test simples with less similarity; arta_rho/TestARTa_rho -> 1, system requires more similarity to pass the test samples with the selected prototype. default = 0.0
 arta_rho=0.5
