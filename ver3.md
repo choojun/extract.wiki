@@ -1,4 +1,4 @@
-# Version 3 for Extract
+# Extract
 
 ## Requirements for Extract API
 1. installed MySQL, watch the demonstration with the WinXP-MySQL5.6 at video clip https://www.youtube.com/watch?v=4xnlArTldKo 
