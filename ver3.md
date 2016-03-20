@@ -5,15 +5,15 @@
 2. Java JDK1.6 and above, watch the demonstration with WinXP-Java1.6 at video clip https://www.youtube.com/watch?v=wj9hoAUaFs8
 3. Extract API (in zip file)
 
-## Step-by-step for loading created data mart, e.g. IRIS data set, into MySQL
+## Step-by-step for using Extract 3.x via command line
+1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
+2. create MySQL database objects for Extract 3.x , which is prepared in file dbscript/extract3_mysql.sql, into database instance ig.
+3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig.
+4. configure Extract 3.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
+5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. 
 
-## Step-by-step for performing command line execution for FAM/FMM Training
-
-## Step-by-step for performing command line execution for FAM/FMM Rule Extraction
-
-## Step-by-step for performing command line execution for FAM/FMM Prediction
-
-## Step-by-step for preparing scripts for data mart, e.g. PID
+Above demonstrations are captured in video clip. Watch each of them at the following URL.
+* extract 3.0 release 20160320: https://www.youtube.com/watch?v=9b99nmila88
 
 ## Supported configurable functionalities in extract.properties
 ```
