@@ -1,8 +1,8 @@
 # Version 3 for Extract
 
 ## Requirements for Extract API
-1. installed MySQL, watch the demonstration with the WinXP-MySQL5.6 at YouTube https://www.youtube.com/watch?v=4xnlArTldKo 
-2. Java JDK1.6 and above
+1. installed MySQL, watch the demonstration with the WinXP-MySQL5.6 at video clip https://www.youtube.com/watch?v=4xnlArTldKo 
+2. Java JDK1.6 and above, watch the demonstration with WinXP-Java1.6 at video clip https://www.youtube.com/watch?v=wj9hoAUaFs8
 3. Extract API (in zip file)
 
 ## Step-by-step for loading created data mart, e.g. IRIS data set, into MySQL
