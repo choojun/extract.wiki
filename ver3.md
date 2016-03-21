@@ -156,12 +156,13 @@ public class MyIris
 	}
 }
 ```
-* 
+Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract3/dataset/
+* Please proceed with the 3rd step as stated at below. 
 
 ## Step-by-step for using Extract 3.x via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
 2. create MySQL database objects for Extract 3.x , which is prepared in file dbscript/extract3_mysql.sql, into database instance ig.
-3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig.
+3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
 4. configure Extract 3.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
 5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. 
 
