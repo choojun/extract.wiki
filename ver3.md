@@ -165,10 +165,49 @@ public class MyIris
 2. create MySQL database objects for Extract 3.x , which is prepared in file dbscript/extract3_mysql.sql, into database instance ig.
 3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
 4. configure Extract 3.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
-5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. 
+5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 3.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
 
-Above demonstrations are captured in video clip. Watch each of them at the following URL.
-* extract 3.0 release 20160320: https://www.youtube.com/watch?v=9b99nmila88
+##  Step-by-step for using Extract 3.x via API invocation
+* Suppose that you had declared the following objects in a Java class
+```
+...
+// 100 for FAM
+// 400 for FMM
+int network = 1;
+String propFilePath = "/home/choojun/workspace/extract3/conf/extract.properties";
+String dataFilePath = "/home/choojun/workspace/extract3/sample/iris_data_predictdata.txt";
+...
+```
+
+### Invoking Extract API for network training
+* Create a Java class with the following lines.
+```
+import edu.wou.extract.cmdline.Training;
+...
+Training myObj = new Training();
+myObj.runIt(network, propFilePath);
+myObj = null;
+```
+
+### Invoking Extract API for network rule extraction
+* Create a Java class with the following lines.
+```
+import edu.wou.extract.cmdline.RuleExtraction;
+...
+RuleExtraction myObj = new RuleExtraction();
+myObj.runIt(network, propFilePath);
+myObj = null;
+```
+
+### Invoking Extract API for network predicting
+* Create a Java class with the following lines.
+```
+import edu.wou.extract.cmdline.Prediction;
+...
+Predicting myObj = new Predicting();
+myObj.runIt(network, propFilePath, dataFilePath);
+myObj = null;
+```
 
 ## Supported configurable functionalities in extract.properties
 ```
