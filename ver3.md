@@ -174,7 +174,7 @@ public class MyIris
 ...
 // 100 for FAM
 // 400 for FMM
-int network = 1;
+int network = 400;
 String propFilePath = "/home/choojun/workspace/extract3/conf/extract.properties";
 String dataFilePath = "/home/choojun/workspace/extract3/sample/iris_data_predictdata.txt";
 ...
@@ -214,8 +214,8 @@ myObj = null;
 ```
 
 ### D4. Output of API invocation
-* extract 3.0 release 20160320: Retrieve the outputs from the log file
-* future release: Retrive via API invocation :smile: 
+* extract 3.0 release 20160320: Retrieve outputs from the log file
+* future release: Retrive outputs via the API invocation :smile: 
 
 
 ## E. Supported configurable functionalities in extract.properties
