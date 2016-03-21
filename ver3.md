@@ -1,11 +1,11 @@
 # Extract
 
-## Requirements for Extract API
+## A. Requirements for Extract API
 1. installed MySQL, watch the demonstration with the WinXP-MySQL5.6 at video clip https://www.youtube.com/watch?v=4xnlArTldKo 
 2. Java JDK1.6 and above, watch the demonstration with WinXP-Java1.6 at video clip https://www.youtube.com/watch?v=wj9hoAUaFs8
 3. Extract API (in zip file)
 
-## Step-by-step for preparing scripts for data mart, e.g. Iris dataset
+## B. Step-by-step for preparing scripts for data mart, e.g. Iris dataset
 * Suppose that the raw data file of data mart is created as follows.
 ```
 5.1,3.5,1.4,0.2,Iris-setosa
@@ -19,6 +19,7 @@
 * Note that first four and fifth columns are the features and target class.
 * Create the following Java class for invoking Extract's API and converting the given columns into Extract scripts
 ```
+...
 import java.util.ArrayList;
 import edu.wou.extract.cmdline.DatabaseObject;
 public class MyIris
@@ -160,14 +161,14 @@ public class MyIris
 * Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract3/dataset/
 * Please proceed with the 3rd step as stated at below section.
 
-## Step-by-step for using Extract 3.x via command line
+## C. Step-by-step for using Extract 3.x via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
 2. create MySQL database objects for Extract 3.x , which is prepared in file dbscript/extract3_mysql.sql, into database instance ig.
 3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
 4. configure Extract 3.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
 5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 3.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
 
-##  Step-by-step for using Extract 3.x via API invocation
+##  D. Step-by-step for using Extract 3.x via API invocation
 * Suppose that you had declared the following objects in a Java class
 ```
 ...
@@ -179,9 +180,10 @@ String dataFilePath = "/home/choojun/workspace/extract3/sample/iris_data_predict
 ...
 ```
 
-### Invoking Extract API for network training
+### D1. Invoking Extract API for network training
 * Create a Java class with the following lines.
 ```
+...
 import edu.wou.extract.cmdline.Training;
 ...
 Training myObj = new Training();
@@ -189,9 +191,10 @@ myObj.runIt(network, propFilePath);
 myObj = null;
 ```
 
-### Invoking Extract API for network rule extraction
+### D2. Invoking Extract API for network rule extraction
 * Create a Java class with the following lines.
 ```
+...
 import edu.wou.extract.cmdline.RuleExtraction;
 ...
 RuleExtraction myObj = new RuleExtraction();
@@ -199,9 +202,10 @@ myObj.runIt(network, propFilePath);
 myObj = null;
 ```
 
-### Invoking Extract API for network predicting
+### D3. Invoking Extract API for network predicting
 * Create a Java class with the following lines.
 ```
+...
 import edu.wou.extract.cmdline.Prediction;
 ...
 Predicting myObj = new Predicting();
@@ -209,7 +213,7 @@ myObj.runIt(network, propFilePath, dataFilePath);
 myObj = null;
 ```
 
-## Supported configurable functionalities in extract.properties
+## E. Supported configurable functionalities in extract.properties
 ```
 #####################
 # Database parameters
@@ -281,7 +285,7 @@ classify=true
 job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA;1=rec_id,2=class,3=Sepal_le,4=Sepal_wd,5=Petal_le,6=Petal_wd
 ```
 
-## Sample output of FMM Training
+## F. Sample output of FMM Training
 ```
 2016-03-18 09:46:36,551: WOU Extract 3.0.0.201603 
 2016-03-18 09:46:36,779: theta:0.01: V: Current highest acc sensi speci = 96.07843 100.0 94.117645 
@@ -295,7 +299,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 2016-03-18 09:46:40,251: IRIS: FMM Training process done=true, Error free = true 
 ```
 
-## Sample output of FMM Rule Extraction
+## G. Sample output of FMM Rule Extraction
 ```
 2016-03-18 09:47:10,702: WOU Extract 3.0.0.201603 
 2016-03-18 09:47:10,881: rule 1 feature SEPAL_LE (7.6 to 7.7)  cf 0.8, target Iris-Virginica 
@@ -341,7 +345,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 2016-03-18 09:47:10,908: IRIS: FMM Rule Extraction process done 
 ```
 
-## Sample output of FMM Prediction
+## H. Sample output of FMM Prediction
 ```
 2016-03-18 09:47:49,306: Taken input:1: 3=5.3 4=3.7 5=1.5 6=0.2  
 2016-03-18 09:47:49,307: Taken input:2: 3=5.3 4=3.7 5=1.5 6=0.3  
