@@ -20,6 +20,7 @@ Note that first four and fifth columns are the features and target class for Iri
 * Create the following Java class for invoking Extract's API and converting the above given columns into Extract scripts
 ```
 import java.util.ArrayList;
+import edu.wou.extract.cmdline.DatabaseObject;
 public class MyIris
 {
 	DatabaseObject dbObj = null;
