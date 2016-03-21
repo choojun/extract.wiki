@@ -5,6 +5,159 @@
 2. Java JDK1.6 and above, watch the demonstration with WinXP-Java1.6 at video clip https://www.youtube.com/watch?v=wj9hoAUaFs8
 3. Extract API (in zip file)
 
+## Step-by-step for preparing scripts for data mart, e.g. Iris dataset
+* Suppose that the raw data file of data mart is created as follows.
+```
+5.1,3.5,1.4,0.2,Iris-setosa
+4.9,3.0,1.4,0.2,Iris-setosa
+7.0,3.2,4.7,1.4,Iris-versicolor
+6.4,3.2,4.5,1.5,Iris-versicolor
+6.3,3.3,6.0,2.5,Iris-virginica
+5.8,2.7,5.1,1.9,Iris-virginica
+...
+```
+Note that first four and fifth columns are the features and target class for Iris dataset. 
+* Create the following Java class for invoking Extract's API and converting the above given columns into Extract scripts
+```
+import java.util.ArrayList;
+public class MyIris
+{
+	DatabaseObject dbObj = null;
+	ArrayList<String> features = new ArrayList<String>();
+	ArrayList<String> featureDesc = new ArrayList<String>();
+	ArrayList<String> featureType = new ArrayList<String>();
+	ArrayList<String> featureDataType = new ArrayList<String>();
+	ArrayList<String> ids = new ArrayList<String>();
+	// for rule
+	ArrayList<String> classID = new ArrayList<String>();
+	ArrayList<String> classDescVal = new ArrayList<String>();
+	ArrayList<String> classDescName = new ArrayList<String>();
+	// for initial data Data Mark
+	ArrayList<String> column = new ArrayList<String>();
+	ArrayList<String> columnDesc = new ArrayList<String>();
+	ArrayList<String> columnType = new ArrayList<String>();
+	ArrayList<String> columnDataType = new ArrayList<String>();
+	String columnCode = null;
+	String vColumnCode = null; 
+	
+	private void doIris()
+	{
+		// =========================================
+		// Part A: Customize below lines for your dataset
+		// =========================================
+		String DMID = "IRIS";
+		String DMShortName = "datamart5";
+		String rawTable = "IRIS";
+		String rawTableID = "REC_ID";
+		String classColumnName = "CLASS";
+		int classColumnPosition = 5;// position at raw data file
+		String localPath = "/home/choojun/workspace/extract3/dataset/";
+		String INPUT_DATA_FILE = localPath + "iris.data";
+		dbObj = new DatabaseObject(INPUT_DATA_FILE);
+
+		// =========================================
+		// Part B: Customize below lines for your data set
+		// =========================================
+		features = new ArrayList<String>();
+		
+		// 1st feature
+		features.add("SEPAL_LE");
+		featureDesc.add("Sepal LE");
+		featureType.add("F");
+		featureDataType.add("N");
+
+		// 2nd feature
+		features.add("SEPAL_WD");
+		featureDesc.add("Sepal WD");
+		featureType.add("F");
+		featureDataType.add("N");
+
+		// 3rd feature
+		features.add("PETAL_LE");
+		featureDesc.add("Petal LE");
+		featureType.add("F");
+		featureDataType.add("N");
+
+		// 4th feature
+		features.add("PETAL_WD");
+		featureDesc.add("Petal WD");
+		featureType.add("F");
+		featureDataType.add("N");
+
+		// =========================================
+		// Part C: Customize below lines for your data set
+		// =========================================
+		ids = new ArrayList<String>();
+		ids.add("3"); // for 1st feature 
+		ids.add("4"); // for 2nd feature
+		ids.add("5"); // for 3rd feature
+		ids.add("6"); // for 4th feature
+
+		// =========================================
+		// Part D: Customize below lines for your data set
+		// =========================================
+		classID = new ArrayList<String>();
+		classDescVal = new ArrayList<String>();
+		classDescName = new ArrayList<String>();
+		
+		// 1st type of target
+		classID.add("0");
+		classDescVal.add("Iris-Setosa");
+		classDescName.add("Iris-Setosa");
+		
+		// 2nd type of target
+		classID.add("1");
+		classDescVal.add("Iris-Versicolor");
+		classDescName.add("Iris-Versicolor");
+		
+		// 3rd type of target
+		classID.add("2");
+		classDescVal.add("Iris-Virginica");
+		classDescName.add("Iris-Virginica");
+
+		// =========================================
+		// Part E: below lines are generic in Extract API (do not change them)
+		// =========================================
+
+		dbObj.createTables(DMID, rawTable, rawTable + "DATA", features,
+				classColumnName, rawTableID);
+		dbObj.createViews(DMID, ids, features, classColumnName);
+
+		vColumnCode = "dmvcol"+DMID.toLowerCase();
+		columnCode = "dmcol"+DMID.toLowerCase();
+		// position at ArrayList
+		column = (ArrayList<String>) features.clone();
+		column.add(0, rawTableID);
+		column.add(1, classColumnName);
+		// position at ArrayList
+		columnDesc = (ArrayList<String>) featureDesc.clone();
+		columnDesc.add(0, "Record ID");
+		columnDesc.add(1, "Class Type");
+		// position at ArrayList
+		columnType = (ArrayList<String>) featureType.clone();
+		columnType.add(0, "R"); // R=Reference ID for Data mart
+		columnType.add(1, "C"); // C=Class
+		// position at ArrayList
+		columnDataType = (ArrayList<String>) featureDataType.clone();
+		columnDataType.add(0, "N"); // N=Numeric
+		columnDataType.add(1, "N"); // N=Numeric
+
+		dbObj.initData(DMID, DMShortName, rawTable, rawTable + "DATA", rawTableID,
+				classID, classDescVal, classDescName, features, classColumnName,
+				classColumnPosition, INPUT_DATA_FILE, ",", column, columnDesc,
+				columnType, columnDataType, columnCode, vColumnCode);
+		dbObj = null;
+	}
+
+	public static void main(String[] args)
+	{
+		MyIris myObj = new MyIris();
+		myObj.doIris();
+	}
+}
+```
+* 
+
 ## Step-by-step for using Extract 3.x via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
 2. create MySQL database objects for Extract 3.x , which is prepared in file dbscript/extract3_mysql.sql, into database instance ig.
