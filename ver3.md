@@ -169,7 +169,7 @@ public class MyIris
 5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 3.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
 
 ##  D. Step-by-step for using Extract 3.x via API invocation
-* Suppose that you had declared the following objects in a Java class
+* Suppose that you have declared the following objects in a Java class
 ```
 ...
 // 100 for FAM
@@ -180,8 +180,8 @@ String dataFilePath = "/home/choojun/workspace/extract3/sample/iris_data_predict
 ...
 ```
 
-### D1. Invoking Extract API for network training
-* Create a Java class with the following lines.
+### D1. Invoking Extract API for the network training
+* Add the following lines into your Java class
 ```
 ...
 import edu.wou.extract.cmdline.Training;
@@ -191,8 +191,8 @@ myObj.runIt(network, propFilePath);
 myObj = null;
 ```
 
-### D2. Invoking Extract API for network rule extraction
-* Create a Java class with the following lines.
+### D2. Invoking Extract API for the network rule extraction
+* Add the following lines into your Java class
 ```
 ...
 import edu.wou.extract.cmdline.RuleExtraction;
@@ -202,8 +202,8 @@ myObj.runIt(network, propFilePath);
 myObj = null;
 ```
 
-### D3. Invoking Extract API for network predicting
-* Create a Java class with the following lines.
+### D3. Invoking Extract API for the network predicting
+* Add the following lines into your Java class
 ```
 ...
 import edu.wou.extract.cmdline.Prediction;
