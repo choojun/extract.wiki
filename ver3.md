@@ -213,7 +213,7 @@ myObj.runIt(network, propFilePath, dataFilePath);
 myObj = null;
 ```
 
-### D4. Output of API invocation
+### D4. Outputs
 * extract 3.0 release 20160320: Retrieve outputs from the log file
 * future release: Retrive outputs via the API invocation :smile: 
 
