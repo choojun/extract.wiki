@@ -16,8 +16,8 @@
 5.8,2.7,5.1,1.9,Iris-virginica
 ...
 ```
-Note that first four and fifth columns are the features and target class for Iris dataset. 
-* Create the following Java class for invoking Extract's API and converting the above given columns into Extract scripts
+* Note that first four and fifth columns are the features and target class.
+* Create the following Java class for invoking Extract's API and converting the given columns into Extract scripts
 ```
 import java.util.ArrayList;
 import edu.wou.extract.cmdline.DatabaseObject;
@@ -157,8 +157,8 @@ public class MyIris
 	}
 }
 ```
-Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract3/dataset/
-* Please proceed with the 3rd step as stated at below. 
+* Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract3/dataset/
+* Please proceed with the 3rd step as stated at below section.
 
 ## Step-by-step for using Extract 3.x via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
