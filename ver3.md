@@ -207,12 +207,12 @@ ExtractAnalysis[] ea = myObj.runIt(network, propFilePath);
 myObj = null;
 for (int i = 0; i < ea.length; i++)
 {
-   System.out.println("rule=" + ruleId);
-   System.out.println("feature=" + feature);
-   System.out.println("lower bound=" + lBound);
-   System.out.println("upper bound=" + uBound);
-   System.out.println("confidence level=" + cfValue);
-   System.out.println("target class=" + targetClass);
+   System.out.println("rule=" + ea[i].getRuleId());
+   System.out.println("feature=" + ea[i].getFeature());
+   System.out.println("lower bound=" + ea[i].getlBound());
+   System.out.println("upper bound=" + ea[i].getuBound());
+   System.out.println("confidence level=" + ea[i].getCfValue());
+   System.out.println("target class=" + ea[i].getTargetClass());
 }
 ```
 
