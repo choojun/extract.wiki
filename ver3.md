@@ -187,8 +187,13 @@ String dataFilePath = "/home/choojun/workspace/extract3/sample/iris_data_predict
 import edu.wou.extract.cmdline.Training;
 ...
 Training myObj = new Training();
-myObj.runIt(network, propFilePath);
+ExtractOutput eo = myObj.runIt(network, propFilePath);
 myObj = null;
+System.out.println("Voted Accuracy=" + eo.getVotedAccuracy());
+System.out.println("Sensitivity=" + eo.getVotedSensitivity());
+System.out.println("Specificity=" + eo.getVotedSpecificity());
+System.out.println("Best Theta=" + eo.getBestRhoTheta());
+System.out.println("Best Gamma=" + eo.getBestBetaGamma());
 ```
 
 ### D2. Invoking Extract API for the network rule extraction
@@ -198,8 +203,17 @@ myObj = null;
 import edu.wou.extract.cmdline.RuleExtraction;
 ...
 RuleExtraction myObj = new RuleExtraction();
-myObj.runIt(network, propFilePath);
+ExtractAnalysis[] ea = myObj.runIt(network, propFilePath);
 myObj = null;
+for (int i = 0; i < ea.length; i++)
+{
+   System.out.println("rule=" + ruleId);
+   System.out.println("feature=" + feature);
+   System.out.println("lower bound=" + lBound);
+   System.out.println("upper bound=" + uBound);
+   System.out.println("confidence level=" + cfValue);
+   System.out.println("target class=" + targetClass);
+}
 ```
 
 ### D3. Invoking Extract API for the network predicting
@@ -209,13 +223,15 @@ myObj = null;
 import edu.wou.extract.cmdline.Prediction;
 ...
 Predicting myObj = new Predicting();
-myObj.runIt(network, propFilePath, dataFilePath);
+ExtractOutput eo = myObj.runIt(network, propFilePath, dataFilePath);
 myObj = null;
+System.out.println("Target class=" + eo.getAllTargetClass());
+System.out.println("Confidence level=" + eo.getAllTargetClassCL());
 ```
 
 ### D4. Outputs
 * extract 3.0 release 20160320: Retrieve outputs from the log file
-* future release: Retrive outputs via the API invocation :smile: 
+* extract 3.0 release 20160323: Retrieve outputs from the log file and APIs
 
 
 ## E. Supported configurable functionalities in extract.properties
