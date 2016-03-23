@@ -184,6 +184,7 @@ String dataFilePath = "/home/choojun/workspace/extract3/sample/iris_data_predict
 * Add the following lines into your Java class
 ```
 ...
+import edu.wou.extract.ExtractOutput;
 import edu.wou.extract.cmdline.Training;
 ...
 Training myObj = new Training();
@@ -200,6 +201,7 @@ System.out.println("Best Gamma=" + eo.getBestBetaGamma());
 * Add the following lines into your Java class
 ```
 ...
+import edu.wou.extract.ExtractAnalysis;
 import edu.wou.extract.cmdline.RuleExtraction;
 ...
 RuleExtraction myObj = new RuleExtraction();
@@ -220,6 +222,7 @@ for (int i = 0; i < ea.length; i++)
 * Add the following lines into your Java class
 ```
 ...
+import edu.wou.extract.ExtractOutput;
 import edu.wou.extract.cmdline.Prediction;
 ...
 Predicting myObj = new Predicting();
