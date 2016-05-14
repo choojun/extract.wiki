@@ -197,6 +197,7 @@ System.out.println("Best Theta=" + eo.getBestRhoTheta());
 System.out.println("Best Gamma=" + eo.getBestBetaGamma());
 ```
 * Only sample records with TRFLAG='A' will be trainned. No training will be in place for samples records with TRFLAG='T'. TRFLAG is kept in the database table object OBDDATA, for example of datamart OBD.
+* Watch the step-step guide for weight reloading at video clip https://www.youtube.com/watch?v=D8YtE18v-6I
 
 ### D2. Invoking Extract API for the network rule extraction
 * Add the following lines into your Java class
