@@ -196,6 +196,7 @@ System.out.println("Specificity=" + eo.getVotedSpecificity());
 System.out.println("Best Theta=" + eo.getBestRhoTheta());
 System.out.println("Best Gamma=" + eo.getBestBetaGamma());
 ```
+* Only sample records with TRFLAG='A' will be trainned. No training will be in place for samples records with TRFLAG='T'. TRFLAG is kept in the database table object OBDDATA, for example of datamart OBD.
 
 ### D2. Invoking Extract API for the network rule extraction
 * Add the following lines into your Java class
@@ -234,7 +235,7 @@ System.out.println("Confidence level=" + eo.getAllTargetClassCL());
 
 ### D4. Outputs
 * extract 3.0 release 20160320: Retrieve outputs from the log file
-* extract 3.0 release 20160323: Retrieve outputs from the log file and APIs
+* extract 3.0 release 20160323 and later: Retrieve outputs from the log file and APIs
 
 
 ## E. Supported configurable functionalities in extract.properties
