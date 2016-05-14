@@ -294,7 +294,7 @@ uthreshold=0.5
 random1=true
 # Randomization on training data
 random2=true
-# reload_weights: true = enable network to retrieve back old prototype, false = network will re-learn all the available samples to form new prototype
+# reload_weights: true = enable network to retrieve back old prototype, false = network will learn the available samples (TRFALG='A') to form new prototype. Note that no training will be performed if all samples with TRFLAG='T'
 reload_weights=false
 # ruleOn: true = enable rule extraction; false = disable rule extraction
 ruleOn=true
