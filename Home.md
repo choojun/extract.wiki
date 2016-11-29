@@ -10,9 +10,11 @@ Proper data pre-processing, network structure selection, and network training al
 
 
 ## Benefits
+
 ### .edu perspective
 *  As a development platform to facilitate researchers in exploring the usability of various ANN models and algorithms.
 * As a leaning platform for tertiary students in exploring various ANN models and algorithms and the associated benefits.
+
 ### .com perspective 
 * As a common platform for integrating third party or proprietary solutions.
 * As a development platform for software houses to extend their product designs and solutions. 
@@ -23,7 +25,7 @@ Proper data pre-processing, network structure selection, and network training al
 * [Professor Chee Peng LIM](http://www.cs.usm.my/v3/viewStaff.php?view=134)
 
 ## Source Codes 
-Check out a complete source code from our github repository or using Eclipse to perform the SVN activity (see [how to](https://www.youtube.com/watch?v=OAjegWMwUXU))
+You may either check out a complete source code from our github repository or use the Eclipse to perform the SVN activity (see [how to](https://www.youtube.com/watch?v=OAjegWMwUXU))
 
 ## License 
 The software distribution is based on GNU General Public License, version 3 (GPL-3.0), see more details at URL http://www.opensource.org/licenses/gpl-3.0.html
