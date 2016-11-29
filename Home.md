@@ -53,7 +53,8 @@ Release 1.x.x.x
 * [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=147 Silver Prize]: Data Extraction (http://diadem.cs.ox.ac.uk/), a project from University of Oxford
 * [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=147 Silver Prize]: '''USM Extract''' (http://extract.java.net/), a project from [http://www.usm.my University of Science Malaysia], Malaysia
 * [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=146 Intel Special Award]: the MeeGo mobile project from Shanghai Jiao Tong University, China
-* [[image: 2011oss.jpg]] 
+* ![OSS 2011](https://github.com/choojun/extract/blob/master/webimages/2011oss.jpg) 
+
 
 ## Citation 
 If you would like to cite USM Extract, cite the following URL:
