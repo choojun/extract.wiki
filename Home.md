@@ -18,9 +18,9 @@ Proper data pre-processing, network structure selection, and network training al
 * As a development platform for software houses to extend their product designs and solutions. 
 
 ## USM Extract Team 
-[[image: usmextract_team.png | 277x330px]] 
-* [http://choojun.java.net Mr Choo Jun Tan]. The guy with no hair :p
-* [http://www.cs.usm.my/v3/viewStaff.php?view=134 Professor Chee Peng Lim]
+![USM Extract team](https://github.com/choojun/extract/blob/master/webimages/usmextract_team.png)
+* [Mr Choo Jun Tan](https://github.com/choojun/share/wiki. The guy with no hair :p
+* [Professor Chee Peng Lim](http://www.cs.usm.my/v3/viewStaff.php?view=134)
 
 ## Source Codes 
 Check out a complete source code from our Subversion
