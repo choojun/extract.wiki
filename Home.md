@@ -23,19 +23,17 @@ Proper data pre-processing, network structure selection, and network training al
 * [Professor Chee Peng LIM](http://www.cs.usm.my/v3/viewStaff.php?view=134)
 
 ## Source Codes 
-Check out a complete source code from our Subversion
- svn checkout <nowiki>https://svn.java.net/svn/extract~svn/tag/<release version>/extract</nowiki>
-or using Eclipse to perform the same activity (see [http://java.net/projects/extract/downloads/download/usmextract_webapp_showcase_setup.avi how to] )
+Check out a complete source code from our github repository or using Eclipse to perform the SVN activity (see [how to](https://www.youtube.com/watch?v=OAjegWMwUXU))
 
 ## License 
 The software distribution is based on GNU General Public License, version 3 (GPL-3.0), see more details at URL http://www.opensource.org/licenses/gpl-3.0.html
 
 ## Change Log 
 Release 2.0.0.201108
-* Web 2.0 ready with [http://www.icefaces.org IceFaces], [http://www.springsource Spring] and [http://www.hibernate.org Hibernate] development frameworks
-* Switch prototype from commercial to Open Source RDBMS ([http://www.mysql.com MySQL Community Server version 5.1]) 
-* Switch prototype from commercial to Open Source web application server ([http://tomcat.apache.org Apache Tomcat Web Application Server version 6]) 
-* Preload and test with data sets from [http://archive.ics.uci.edu/ml UCI Machine Learning Repository]
+* Web 2.0 ready with [IceFaces](http://www.icefaces.org), [Spring](http://www.springsource) and [Hibernate](http://www.hibernate.org) development frameworks
+* Switch prototype from commercial to Open Source RDBMS ([MySQL Community Server version 5.1](http://www.mysql.com)) 
+* Switch prototype from commercial to Open Source web application server ([Apache Tomcat Web Application Server version 6](http://tomcat.apache.org)) 
+* Preload and test with data sets from [UCI Machine Learning Repository](http://archive.ics.uci.edu/ml)
 * Equip with advanced ANN algorithms for solving classification and clustering problems
 * Prepare documentations and video clips
 * Enrol for competition [Open Source Software World Challenge 2011](http://www.ossaward.org) ![USM Extract team](https://github.com/choojun/extract/blob/master/webimages/2011osswc.jpg) Graphic credit to http://project.oss.kr/ (the korean version of http://ossaward.org/)
@@ -51,7 +49,7 @@ Release 1.x.x.x
 * [Grand Prize](http://pointclouds.org/news/2011/11/23/pcl-ossaward-2011/): [Point Cloud Library](http://pointclouds.org/), a collaborative project between many different institutions around the world
 * [Gold Prize](http://image.diku.dk/shark/): The Shark Project, a collaborative effort from universities in Denmark, Switzerland, and Germany
 * [Silver Prize](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): [Data Extraction](http://diadem.cs.ox.ac.uk/), a project from University of Oxford
-* [Silver Prize](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): ['''USM Extract'''](http://extract.java.net/), a project from [University of Science Malaysia](http://www.usm.my), Malaysia
+* [Silver Prize](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): **[USM Extract](https://github.com/choojun/extract/wiki)**, a project from [University of Science Malaysia (USM)](http://www.usm.my), Malaysia
 * [Intel Special Award](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): the MeeGo mobile project from Shanghai Jiao Tong University, China
 ![OSS 2011](https://github.com/choojun/extract/blob/master/webimages/2011oss.jpg) 
 
@@ -59,7 +57,7 @@ Release 1.x.x.x
 ## Citation 
 If you would like to cite USM Extract, cite the following URL:
 
-Choo Jun Tan and Chee Peng Lim, USM Extract: A Sustainable Soft-Computing Platform, 2011, software available at http://extract.java.net.
+Choo Jun Tan and Chee Peng Lim, USM Extract: A Sustainable Soft-Computing Platform, 2011, software available at https://github.com/choojun/extract/wiki.
 
 The bibtex format is as follows
 
@@ -68,7 +66,7 @@ The bibtex format is as follows
     author = {Choo Jun Tan and Chee Peng Lim},
     title = {{USM Extract}: A Sustainable Soft-Computing Platform},
     year = {2011},
-    note = {Software available at \url{http://extract.java.net}}
+    note = {Software available at https://github.com/choojun/extract/wiki}
   }
 ```
 
