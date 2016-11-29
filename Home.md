@@ -19,8 +19,8 @@ Proper data pre-processing, network structure selection, and network training al
 
 ## USM Extract Team 
 ![USM Extract team](https://github.com/choojun/extract/blob/master/webimages/usmextract_team.png)
-* [Mr Choo Jun Tan](https://github.com/choojun/share/wiki. The guy with no hair :p
-* [Professor Chee Peng Lim](http://www.cs.usm.my/v3/viewStaff.php?view=134)
+* [Mr Choo Jun TAN](https://github.com/choojun/share/wiki) The guy with no hair :p
+* [Professor Chee Peng LIM](http://www.cs.usm.my/v3/viewStaff.php?view=134)
 
 ## Source Codes 
 Check out a complete source code from our Subversion
@@ -38,13 +38,13 @@ Release 2.0.0.201108
 * Preload and test with data sets from [http://archive.ics.uci.edu/ml UCI Machine Learning Repository]
 * Equip with advanced ANN algorithms for solving classification and clustering problems
 * Prepare documentations and video clips
-* Enrol for competition [http://www.ossaward.org Open Source Software World Challenge 2011] [[image: 2011osswc.jpg | 938x313px]] Graphic credit to http://project.oss.kr/ (the korean version of http://ossaward.org/)
+* Enrol for competition [Open Source Software World Challenge 2011](http://www.ossaward.org) ![USM Extract team](https://github.com/choojun/extract/blob/master/webimages/2011osswc.jpg) Graphic credit to http://project.oss.kr/ (the korean version of http://ossaward.org/)
 * Release as a GPL based project in http://java.net
 * Known bugs
 ** Rules (for all networks) does not show decimal values.
 ** The number of features is limited by the capability of RDBMS.
 Release 1.x.x.x
-* Prototype with [http://struts.apache.org Apache Struts]
+* Prototype with [Apache Struts]http://struts.apache.org)
 
 ## USM Extract Award 
 * Korea Open Source Software (OSS) World Challenge 2011 Competition result at [http://www.youtube.com/watch?v=5lz05bPTPVU Korea TV news], [http://www.bloter.net/archives/84887 another blog news], [http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011 web site]
