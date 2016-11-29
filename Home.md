@@ -47,12 +47,12 @@ Release 1.x.x.x
 * Prototype with [http://struts.apache.org Apache Struts]
 
 ## USM Extract Award 
-* Korea Open Source Software (OSS) World Challenge 2011 Competition result at [http://www.youtube.com/watch?v=5lz05bPTPVU Korea TV news], [http://project.oss.kr/bbs/board.php?bo_table=report&wr_id=68 blog news], [http://www.bloter.net/archives/84887 another blog news], [http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011 web site], [http://www.pointclouds.org/news/pcl-ossaward-2011.html another web site]
-* [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=148 Grand Prize]: Point Cloud Library (http://pointclouds.org/), a collaborative project between many different institutions around the world
-* [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=147 Gold Prize]: The Shark Project (http://image.diku.dk/shark/ or http://shark-project.sourceforge.net/doc/), a collaborative effort from universities in Denmark, Switzerland, and Germany
-* [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=147 Silver Prize]: Data Extraction (http://diadem.cs.ox.ac.uk/), a project from University of Oxford
-* [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=147 Silver Prize]: '''USM Extract''' (http://extract.java.net/), a project from [http://www.usm.my University of Science Malaysia], Malaysia
-* [http://project.oss.kr/bbs/board.php?bo_table=gallery&wr_id=146 Intel Special Award]: the MeeGo mobile project from Shanghai Jiao Tong University, China
+* Korea Open Source Software (OSS) World Challenge 2011 Competition result at [http://www.youtube.com/watch?v=5lz05bPTPVU Korea TV news], [http://www.bloter.net/archives/84887 another blog news], [http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011 web site]
+* [http://pointclouds.org/news/2011/11/23/pcl-ossaward-2011/ Grand Prize]: Point Cloud Library (http://pointclouds.org/), a collaborative project between many different institutions around the world
+* [http://image.diku.dk/shark/ Gold Prize]: The Shark Project (http://image.diku.dk/shark/), a collaborative effort from universities in Denmark, Switzerland, and Germany
+* [http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011 Silver Prize]: Data Extraction (http://diadem.cs.ox.ac.uk/), a project from University of Oxford
+* [http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011 Silver Prize]: '''USM Extract''' (http://extract.java.net/), a project from [http://www.usm.my University of Science Malaysia], Malaysia
+* [http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011 Intel Special Award]: the MeeGo mobile project from Shanghai Jiao Tong University, China
 * ![OSS 2011](https://github.com/choojun/extract/blob/master/webimages/2011oss.jpg) 
 
 
