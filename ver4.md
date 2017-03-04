@@ -161,14 +161,14 @@ public class MyIris
 * Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract4/dataset/
 * Please proceed with the 3rd step as stated at below section.
 
-## C. Step-by-step for using Extract 3.x via command line
+## C. Step-by-step for using Extract 4.x via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
-2. create MySQL database objects for Extract 3.x , which is prepared in file dbscript/extract4_mysql.sql, into database instance ig.
+2. create MySQL database objects for Extract 4.x , which is prepared in file dbscript/extract4_mysql.sql, into database instance ig.
 3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
-4. configure Extract 3.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
-5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 3.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
+4. configure Extract 4.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
+5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 4.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
 
-##  D. Step-by-step for using Extract 3.x via API invocation
+##  D. Step-by-step for using Extract 4.x via API invocation
 * Suppose that you have declared the following objects in a Java class
 ```
 ...
@@ -235,8 +235,8 @@ System.out.println("Confidence level=" + eo.getAllTargetClassCL());
 ```
 
 ### D4. Outputs
-* extract 3.0 release 20160320: Retrieve outputs from the log file
-* extract 3.0 release 20160323 and later: Retrieve outputs from the log file and APIs
+* extract 4.0 release 20160320: Retrieve outputs from the log file
+* extract 4.0 release 20160323 and later: Retrieve outputs from the log file and APIs
 
 
 ## E. Supported configurable functionalities in extract.properties
@@ -304,7 +304,7 @@ ruleOn=true
 autoTune=true
 # missing data: true = enable estimation missing features, false = disable estimation missing features
 missing_data=true
-# for fmm: true = classification (must apply this in version 3.x); false = clustering (not supported in version 3.x)
+# for fmm: true = classification (must apply this in version 4.x); false = clustering (not supported in version 4.x)
 classify=true
 
 # job is data mart set name with convention: <name>;<name>DATA;VIEW<name>NORMDATA;VIEW<name>NORMTRAINDATA;VIEW<name>NORMPREDICTDATA;1=rec_id,2=class,3=<feature1>,...
@@ -313,7 +313,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 
 ## F. Sample output of FMM Training
 ```
-2016-03-18 09:46:36,551: WOU Extract 3.0.0.201603 
+2016-03-18 09:46:36,551: WOU Extract 4.0.0.201703 
 2016-03-18 09:46:36,779: theta:0.01: V: Current highest acc sensi speci = 96.07843 100.0 94.117645 
 2016-03-18 09:46:37,080: theta:0.17: V: Current highest acc sensi speci = 98.039215 100.0 97.05882 
 2016-03-18 09:46:38,244: theta/gamma:0.17/1.0: L: Current highest acc sensi speci = 98.039215 100.0 97.05882 
@@ -327,7 +327,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 
 ## G. Sample output of FMM Rule Extraction
 ```
-2016-03-18 09:47:10,702: WOU Extract 3.0.0.201603 
+2016-03-18 09:47:10,702: WOU Extract 4.0.0.201703 
 2016-03-18 09:47:10,881: rule 1 feature SEPAL_LE (7.6 to 7.7)  cf 0.8, target Iris-Virginica 
 2016-03-18 09:47:10,881: rule 1 feature SEPAL_WD (2.6 to 3.8)  cf 0.8, target Iris-Virginica 
 2016-03-18 09:47:10,881: rule 1 feature PETAL_LE (6.6 to 6.9)  cf 0.8, target Iris-Virginica 
@@ -376,7 +376,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 2016-03-18 09:47:49,306: Taken input:1: 3=5.3 4=3.7 5=1.5 6=0.2  
 2016-03-18 09:47:49,307: Taken input:2: 3=5.3 4=3.7 5=1.5 6=0.3  
 2016-03-18 09:47:49,307: Taken input:3: 3=5.3 4=3.7 5=1.5 6=0.4  
-2016-03-18 09:47:49,313: WOU Extract 3.0.0.201603 
+2016-03-18 09:47:49,313: WOU Extract 4.0.0.201703 
 2016-03-18 09:47:50,206: IRIS: Normalized input data:3=0.27777782 6=0.041666668 5=0.084745765 4=0.7083334  
 2016-03-18 09:47:50,206: IRIS: Target class:0.0(1.0) 
 2016-03-18 09:47:50,207: IRIS: FMM Prediction process done=true, Error free = true 
