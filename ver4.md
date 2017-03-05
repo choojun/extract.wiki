@@ -17,7 +17,7 @@
 ...
 ```
 * Note that first four and fifth columns are the features and target class.
-* Create the following Java class for invoking Extract's API and converting the given columns into Extract scripts
+* Create the following Java class for invoking Extract's API and converting the given columns into Extract database scripts. Note that there are five parts, i.e. A to E, to be modified as the sample Java code as follows.
 ```
 ...
 import java.util.ArrayList;
