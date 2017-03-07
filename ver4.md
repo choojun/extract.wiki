@@ -17,7 +17,7 @@
 ...
 ```
 * Note that first four and fifth columns are the features and target class.
-* Create the following Java class for invoking Extract's API and converting the given columns into Extract database scripts. Note that there are five parts, i.e. A to E, to be modified as the sample Java code as follows.
+* Create the following Java class file, i.e. MyIris.java, for invoking Extract's API and converting the given columns into Extract database scripts. Note that there are five parts, i.e. A to E, to be modified as the sample Java code as follows.
 ```
 ...
 import java.util.ArrayList;
@@ -159,22 +159,21 @@ public class MyIris
 }
 ```
 * Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract4/dataset/
-* Please proceed with the 3rd step as stated at below section.
+* Please proceed with the 3rd step after the creation of Java class file as above.
 
 ## C. Step-by-step for using Extract 4.x via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
 2. create MySQL database objects for Extract 4.x , which is prepared in file dbscript/extract4_mysql.sql, into database instance ig.
 3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
-4. configure Extract 4.x via file conf/extract.properties. Note that the path of log4j is required in this configuration.
-5. perform command line execution for the FMM/FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 4.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
+4. configure Extract 4.x via file conf/extract.properties. Note that a valid path of log4j is required in this configuration.
+5. perform command line execution for the FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 4.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
 
 ##  D. Step-by-step for using Extract 4.x via API invocation
 * Suppose that you have declared the following objects in a Java class
 ```
 ...
 // 100 for FAM
-// 400 for FMM
-int network = 400;
+int network = 100;
 String propFilePath = "/home/choojun/workspace/extract4/conf/extract.properties";
 String dataFilePath = "/home/choojun/workspace/extract4/sample/iris_data_predictdata.txt";
 ...
@@ -196,7 +195,7 @@ System.out.println("Specificity=" + eo.getVotedSpecificity());
 System.out.println("Best Theta=" + eo.getBestRhoTheta());
 System.out.println("Best Gamma=" + eo.getBestBetaGamma());
 ```
-* Only sample records with TRFLAG='A' will be trainned. No training will be in place for samples records with TRFLAG='T'. TRFLAG is kept in the database table object OBDDATA, for example of datamart OBD.
+* Only sample records with TRFLAG='A' will be trained. No training will be in place for samples records with TRFLAG='T'. TRFLAG is kept in the database table object IRISDATA, for example of datamart IRIS.
 * Watch the step-step guide for weight reloading at video clip https://www.youtube.com/watch?v=D8YtE18v-6I
 
 ### D2. Invoking Extract API for the network rule extraction
@@ -239,7 +238,7 @@ System.out.println("Confidence level=" + eo.getAllTargetClassCL());
 * extract 4.0 release 20160323 and later: Retrieve outputs from the log file and APIs
 
 
-## E. Supported configurable functionalities in extract.properties
+## E. Supported configurable and functionality in extract.properties
 ```
 #####################
 # Database parameters
@@ -256,7 +255,7 @@ db_schema=
 ####################
 # Logging parameters
 ####################
-log4j_lcf=/home/choojun/workspace_wou/extract2/src/log4j.xml
+log4j_lcf=/home/choojun/workspace_wou/extract4/src/log4j.xml
 
 ##################################
 #Parameters in Extract
@@ -271,12 +270,6 @@ arta_beta=1.0
 arta_rho=0.5
 TestARTa_rho=0.0
 
-# expansion parameter for FMM:
-# 0 < theta <= 1 where value theta -> 0, network will create more hyperboxes; theta -> 1, network will create include more input samples into a hyperbox.
-theta=0.4
-# sensitivity parameter for FMM
-gamma=4.0
-
 # fuzzification parameter for FCM incomplete data
 fuzziNum=2
 # FCM-based strategies for incomplete data: 1=WDS; 2=OCS; 3=NPS
@@ -287,7 +280,7 @@ seed=0
 # iNominator/iDenominator: total number of raw data to be train set and remaining as test set. default = 2/3
 iNominator=2
 iDenominator=3
-# Number of Voter: number of network in FAM/FMM, noVoter need to be greater or equal to one (1)
+# Number of Voter: number of network in FAM, noVoter need to be greater or equal to one (1)
 noVoter=1
 
 # pruning threshold: threshold (0 <= x < 1) to prune those less confidence prototype. value x -> 0, system will prune less prototype; value x -> 1, system will keep only those very high condifence prototype, default = 0.4
@@ -304,7 +297,7 @@ ruleOn=true
 autoTune=true
 # missing data: true = enable estimation missing features, false = disable estimation missing features
 missing_data=true
-# for fmm: true = classification (must apply this in version 4.x); false = clustering (not supported in version 4.x)
+# for fam: true = classification (must apply this in version 4.x); false = clustering (not supported in version 4.x)
 classify=true
 
 # job is data mart set name with convention: <name>;<name>DATA;VIEW<name>NORMDATA;VIEW<name>NORMTRAINDATA;VIEW<name>NORMPREDICTDATA;1=rec_id,2=class,3=<feature1>,...
