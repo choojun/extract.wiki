@@ -162,7 +162,7 @@ public class MyIris
 * Please proceed with the 3rd step after the creation of Java class file.
 
 ## C. Sequence of executing database scripts via command line
-1. create MySQL database instance, i.e. ig, using **pre-defined** login id and password (id: root, password: password)
+1. create MySQL database instance, i.e. ig, using **pre-defined** login id and password (id: **root**, password: **password**)
 2. create MySQL database objects for Extract 4.x , which is prepared in file dbscript/extract4_mysql.sql, into database instance ig.
 3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
 4. configure Extract 4.x via file conf/extract.properties. Note that a valid path of log4j is required in this configuration.
