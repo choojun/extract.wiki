@@ -304,7 +304,7 @@ classify=true
 job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA;1=rec_id,2=class,3=Sepal_le,4=Sepal_wd,5=Petal_le,6=Petal_wd
 ```
 
-## F. Sample output of FMM Training
+## F. Sample output of FAM Training
 ```
 2016-03-18 09:46:36,551: WOU Extract 4.0.0.201703 
 2016-03-18 09:46:36,779: theta:0.01: V: Current highest acc sensi speci = 96.07843 100.0 94.117645 
@@ -318,7 +318,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 2016-03-18 09:46:40,251: IRIS: FMM Training process done=true, Error free = true 
 ```
 
-## G. Sample output of FMM Rule Extraction
+## G. Sample output of FAM Rule Extraction
 ```
 2016-03-18 09:47:10,702: WOU Extract 4.0.0.201703 
 2016-03-18 09:47:10,881: rule 1 feature SEPAL_LE (7.6 to 7.7)  cf 0.8, target Iris-Virginica 
@@ -364,7 +364,7 @@ job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA
 2016-03-18 09:47:10,908: IRIS: FMM Rule Extraction process done 
 ```
 
-## H. Sample output of FMM Prediction
+## H. Sample output of FAM Prediction
 ```
 2016-03-18 09:47:49,306: Taken input:1: 3=5.3 4=3.7 5=1.5 6=0.2  
 2016-03-18 09:47:49,307: Taken input:2: 3=5.3 4=3.7 5=1.5 6=0.3  
