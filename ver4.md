@@ -159,16 +159,16 @@ public class MyIris
 }
 ```
 * Note that the generated output files will be located at as given path in variable _localPath_, i.e. /home/choojun/workspace/extract4/dataset/
-* Please proceed with the 3rd step after the creation of Java class file as above.
+* Please proceed with the 3rd step after the creation of Java class file.
 
-## C. Step-by-step for using Extract 4.x via command line
+## C. Sequence of executing database scripts via command line
 1. create MySQL database instance, i.e. ig, using pre-defined login id and password (id: root, password: password)
 2. create MySQL database objects for Extract 4.x , which is prepared in file dbscript/extract4_mysql.sql, into database instance ig.
 3. create MYSQL database objects for IRIS data mart, which is prepared in file dataset/iris.data_*.sql, into database instance ig. The sequence of executing the data mart scripts is i) iris.data_tables.sql, ii) iris.data_views.sql, and iii) iris.data_initdata.sql
 4. configure Extract 4.x via file conf/extract.properties. Note that a valid path of log4j is required in this configuration.
-5. perform command line execution for the FAM network training, rule extraction, and prediction. Note that these steps are demonstrated (extract 4.0 release 20160320) in video clip https://www.youtube.com/watch?v=9b99nmila88
+5. perform command line execution for the FAM network training, rule extraction, and prediction as shown in next step.
 
-##  D. Step-by-step for using Extract 4.x via API invocation
+##  D. Step of invoking the Extract API
 * Suppose that you have declared the following objects in a Java class
 ```
 ...
@@ -232,10 +232,6 @@ myObj = null;
 System.out.println("Target class=" + eo.getAllTargetClass());
 System.out.println("Confidence level=" + eo.getAllTargetClassCL());
 ```
-
-### D4. Outputs
-* extract 4.0 release 20160320: Retrieve outputs from the log file
-* extract 4.0 release 20160323 and later: Retrieve outputs from the log file and APIs
 
 
 ## E. Supported configurable and functionality in extract.properties
@@ -304,82 +300,3 @@ classify=true
 job=IRIS;IRISDATA;VIEWIRISNORMDATA;VIEWIRISNORMTRAINDATA;VIEWIRISNORMPREDICTDATA;1=rec_id,2=class,3=Sepal_le,4=Sepal_wd,5=Petal_le,6=Petal_wd
 ```
 
-## F. Sample output of FAM Training
-```
-2016-03-18 09:46:36,551: WOU Extract 4.0.0.201703 
-2016-03-18 09:46:36,779: theta:0.01: V: Current highest acc sensi speci = 96.07843 100.0 94.117645 
-2016-03-18 09:46:37,080: theta:0.17: V: Current highest acc sensi speci = 98.039215 100.0 97.05882 
-2016-03-18 09:46:38,244: theta/gamma:0.17/1.0: L: Current highest acc sensi speci = 98.039215 100.0 97.05882 
-2016-03-18 09:46:40,250: IRIS: Voted Accuracy=98.039215% 
-2016-03-18 09:46:40,250: IRIS: Sensitivity=100.0% 
-2016-03-18 09:46:40,251: IRIS: Specificity=97.05882% 
-2016-03-18 09:46:40,251: IRIS: Best Theta=0.17 
-2016-03-18 09:46:40,251: IRIS: Best Gamma=1.0 
-2016-03-18 09:46:40,251: IRIS: FMM Training process done=true, Error free = true 
-```
-
-## G. Sample output of FAM Rule Extraction
-```
-2016-03-18 09:47:10,702: WOU Extract 4.0.0.201703 
-2016-03-18 09:47:10,881: rule 1 feature SEPAL_LE (7.6 to 7.7)  cf 0.8, target Iris-Virginica 
-2016-03-18 09:47:10,881: rule 1 feature SEPAL_WD (2.6 to 3.8)  cf 0.8, target Iris-Virginica 
-2016-03-18 09:47:10,881: rule 1 feature PETAL_LE (6.6 to 6.9)  cf 0.8, target Iris-Virginica 
-2016-03-18 09:47:10,881: rule 1 feature PETAL_WD (2.1 to 2.3)  cf 0.8, target Iris-Virginica 
-2016-03-18 09:47:10,881: rule 2 feature SEPAL_LE (5.8 to 6.7)  cf 0.8363637, target Iris-Virginica 
-2016-03-18 09:47:10,882: rule 2 feature SEPAL_WD (2.5 to 3.1)  cf 0.8363637, target Iris-Virginica 
-2016-03-18 09:47:10,882: rule 2 feature PETAL_LE (5.1 to 5.8)  cf 0.8363637, target Iris-Virginica 
-2016-03-18 09:47:10,882: rule 2 feature PETAL_WD (1.8 to 1.9)  cf 0.8363637, target Iris-Virginica 
-2016-03-18 09:47:10,882: rule 3 feature SEPAL_LE (5.4 to 6.3)  cf 1.0, target Iris-Versicolor 
-2016-03-18 09:47:10,882: rule 3 feature SEPAL_WD (2.8 to 3.3)  cf 1.0, target Iris-Versicolor 
-2016-03-18 09:47:10,883: rule 3 feature PETAL_LE (4.5 to 4.7)  cf 1.0, target Iris-Versicolor 
-2016-03-18 09:47:10,883: rule 3 feature PETAL_WD (1.2 to 1.6)  cf 1.0, target Iris-Versicolor 
-2016-03-18 09:47:10,883: rule 4 feature SEPAL_LE (4.6 to 5.4)  cf 1.0, target Iris-Setosa 
-2016-03-18 09:47:10,883: rule 4 feature SEPAL_WD (3.0 to 3.5)  cf 1.0, target Iris-Setosa 
-2016-03-18 09:47:10,884: rule 4 feature PETAL_LE (1.2 to 1.9)  cf 1.0, target Iris-Setosa 
-2016-03-18 09:47:10,884: rule 4 feature PETAL_WD (0.1 to 0.4)  cf 1.0, target Iris-Setosa 
-2016-03-18 09:47:10,884: rule 5 feature SEPAL_LE (6.4 to 6.7)  cf 0.73333335, target Iris-Virginica 
-2016-03-18 09:47:10,884: rule 5 feature SEPAL_WD (3.0 to 3.2)  cf 0.73333335, target Iris-Virginica 
-2016-03-18 09:47:10,884: rule 5 feature PETAL_LE (5.2 to 5.3)  cf 0.73333335, target Iris-Virginica 
-2016-03-18 09:47:10,885: rule 5 feature PETAL_WD (2.3 to 2.3)  cf 0.73333335, target Iris-Virginica 
-2016-03-18 09:47:10,885: rule 6 feature SEPAL_LE (6.7 to 7.0)  cf 0.8, target Iris-Setosa 
-2016-03-18 09:47:10,885: rule 6 feature SEPAL_WD (3.1 to 3.2)  cf 0.8, target Iris-Setosa 
-2016-03-18 09:47:10,885: rule 6 feature PETAL_LE (4.4 to 4.7)  cf 0.8, target Iris-Setosa 
-2016-03-18 09:47:10,885: rule 6 feature PETAL_WD (1.4 to 1.5)  cf 0.8, target Iris-Setosa 
-2016-03-18 09:47:10,886: rule 7 feature SEPAL_LE (5.1 to 5.1)  cf 0.62857145, target Iris-Versicolor 
-2016-03-18 09:47:10,886: rule 7 feature SEPAL_WD (3.8 to 3.8)  cf 0.62857145, target Iris-Versicolor 
-2016-03-18 09:47:10,886: rule 7 feature PETAL_LE (1.5 to 1.5)  cf 0.62857145, target Iris-Versicolor 
-2016-03-18 09:47:10,886: rule 7 feature PETAL_WD (0.3 to 0.3)  cf 0.62857145, target Iris-Versicolor 
-2016-03-18 09:47:10,887: rule 8 feature SEPAL_LE (5.3 to 5.5)  cf 0.6571429, target Iris-Virginica 
-2016-03-18 09:47:10,887: rule 8 feature SEPAL_WD (3.7 to 4.2)  cf 0.6571429, target Iris-Virginica 
-2016-03-18 09:47:10,887: rule 8 feature PETAL_LE (1.4 to 1.5)  cf 0.6571429, target Iris-Virginica 
-2016-03-18 09:47:10,887: rule 8 feature PETAL_WD (0.2 to 0.2)  cf 0.6571429, target Iris-Virginica 
-2016-03-18 09:47:10,887: rule 9 feature SEPAL_LE (5.5 to 5.8)  cf 0.8666667, target Iris-Setosa 
-2016-03-18 09:47:10,888: rule 9 feature SEPAL_WD (2.3 to 2.7)  cf 0.8666667, target Iris-Setosa 
-2016-03-18 09:47:10,888: rule 9 feature PETAL_LE (3.9 to 4.1)  cf 0.8666667, target Iris-Setosa 
-2016-03-18 09:47:10,888: rule 9 feature PETAL_WD (1.0 to 1.3)  cf 0.8666667, target Iris-Setosa 
-2016-03-18 09:47:10,888: rule 10 feature SEPAL_LE (5.0 to 5.0)  cf 0.6666667, target Iris-Versicolor 
-2016-03-18 09:47:10,889: rule 10 feature SEPAL_WD (2.0 to 2.0)  cf 0.6666667, target Iris-Versicolor 
-2016-03-18 09:47:10,889: rule 10 feature PETAL_LE (3.5 to 3.5)  cf 0.6666667, target Iris-Versicolor 
-2016-03-18 09:47:10,889: rule 10 feature PETAL_WD (1.0 to 1.0)  cf 0.6666667, target Iris-Versicolor 
-2016-03-18 09:47:10,908: IRIS: FMM Rule Extraction process done 
-```
-
-## H. Sample output of FAM Prediction
-```
-2016-03-18 09:47:49,306: Taken input:1: 3=5.3 4=3.7 5=1.5 6=0.2  
-2016-03-18 09:47:49,307: Taken input:2: 3=5.3 4=3.7 5=1.5 6=0.3  
-2016-03-18 09:47:49,307: Taken input:3: 3=5.3 4=3.7 5=1.5 6=0.4  
-2016-03-18 09:47:49,313: WOU Extract 4.0.0.201703 
-2016-03-18 09:47:50,206: IRIS: Normalized input data:3=0.27777782 6=0.041666668 5=0.084745765 4=0.7083334  
-2016-03-18 09:47:50,206: IRIS: Target class:0.0(1.0) 
-2016-03-18 09:47:50,207: IRIS: FMM Prediction process done=true, Error free = true 
-2016-03-18 09:47:50,207: IRIS: ----------------------------------------------- 
-2016-03-18 09:47:50,239: IRIS: Normalized input data:3=0.27777782 6=0.083333336 5=0.084745765 4=0.7083334  
-2016-03-18 09:47:50,239: IRIS: Target class:0.0(1.0) 
-2016-03-18 09:47:50,239: IRIS: FMM Prediction process done=true, Error free = true 
-2016-03-18 09:47:50,240: IRIS: ----------------------------------------------- 
-2016-03-18 09:47:50,271: IRIS: Normalized input data:3=0.27777782 6=0.125 5=0.084745765 4=0.7083334  
-2016-03-18 09:47:50,271: IRIS: Target class:0.0(1.0) 
-2016-03-18 09:47:50,271: IRIS: FMM Prediction process done=true, Error free = true 
-2016-03-18 09:47:50,271: IRIS: ----------------------------------------------- 
-```
