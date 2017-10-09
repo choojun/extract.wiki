@@ -21,8 +21,8 @@ Proper data pre-processing, network structure selection, and network training al
 
 ## USM Extract Team 
 ![USM Extract team](https://github.com/choojun/extract/blob/master/webimages/usmextract_team.png)
-* [Mr Choo Jun TAN](https://github.com/choojun/share/wiki), the guy with no hair :p
-* [Professor Chee Peng LIM](http://www.cs.usm.my/v3/viewStaff.php?view=134)
+* [Choo Jun TAN](https://github.com/choojun/share/wiki), the guy with no hair :p
+* Professor Chee Peng LIM
 
 ## Source Codes 
 You may either check out a complete source code from our github repository or use the Eclipse to perform the SVN activity (see [how to](https://www.youtube.com/watch?v=OAjegWMwUXU))
