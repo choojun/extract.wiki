@@ -50,9 +50,9 @@ Release 1.x.x.x
 * Korea Open Source Software (OSS) World Challenge 2011 Competition result at [Korea TV news](http://www.youtube.com/watch?v=5lz05bPTPVU), [a blog news](http://www.bloter.net/archives/84887), [USM's web site](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011)
 * [Grand Prize](http://pointclouds.org/news/2011/11/23/pcl-ossaward-2011/): [Point Cloud Library](http://pointclouds.org/), a collaborative project between many different institutions around the world, which lead by Stanford University (United State of America)
 * [Gold Prize](http://image.diku.dk/shark/): The Shark Project, a collaborative effort from Ruhr-Universität Bochum (Germany) and University of Copenhagen (Denmark)
-* [Silver Prize](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): [DIADEM Data Extraction](http://diadem.cs.ox.ac.uk/), a project from University of Oxford (United Kingdom)
-* [Silver Prize](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): **[USM Extract](https://github.com/choojun/extract/wiki)**, a project from [University of Science Malaysia (USM)](http://www.usm.my) (Malaysia)
-* [Intel Special Award](http://www.cs.usm.my/index.php/cs-achievements/30-ossworldchal2011): the MeeGo mobile project from Shanghai Jiao Tong University (China)
+* [Silver Prize](https://github.com/choojun/extract/wiki/7.-Photos): [DIADEM Data Extraction](http://diadem.cs.ox.ac.uk/), a project from University of Oxford (United Kingdom)
+* [Silver Prize](http://www.cs.usm.my/index.php/arkib/archived-activities/404-ossworldchal2011): **[USM Extract](https://github.com/choojun/extract/wiki)**, a project from [University of Science Malaysia (USM)](http://www.usm.my) (Malaysia)
+* [Intel Special Award](https://github.com/choojun/extract/wiki/7.-Photos): the MeeGo mobile project from Shanghai Jiao Tong University (China)
 ![OSS 2011](https://github.com/choojun/extract/blob/master/webimages/2011oss.jpg) 
 
 
